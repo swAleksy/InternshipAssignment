@@ -1,4 +1,4 @@
-# Stock Market Simulation Service
+# Remitly internship assignment 2026
 
 A simplified stock market REST API built with Spring Boot. The system supports wallets that can own stocks, a bank acting as the sole liquidity provider, and an audit log of all wallet operations.
 
@@ -8,16 +8,9 @@ A simplified stock market REST API built with Spring Boot. The system supports w
 - **PostgreSQL** as the shared database
 - All components run in **Docker**
 
-```
-Client → Nginx (port XXXX) → app1
-                           → app2
-                               ↓
-                          PostgreSQL
-```
-
 ## Prerequisites
 
-- Docker (with Compose v2)
+- Docker (with Compose)
 
 No Java installation required — the app is built inside Docker.
 
